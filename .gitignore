@@ -1,0 +1,25 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Godot
+godot_project/.godot/
+*.translation
+
+# Blender backups
+*.blend1
+*.blend2
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Local export builds (too large for GitHub)
+builds/
+
+# Secrets
+.env
+.env.*
+*.pem
+credentials.json
